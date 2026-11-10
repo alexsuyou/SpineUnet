@@ -1,6 +1,6 @@
 import torch.nn as nn
 import torch
-from model_parts import CombinationModule
+from .model_parts import CombinationModule
 
 '''
 Arguments:

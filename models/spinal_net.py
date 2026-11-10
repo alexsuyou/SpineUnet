@@ -1,8 +1,8 @@
-from dec_net import DecNet
-import resnet
+from .dec_net import DecNet
+from . import resnet
 import torch.nn as nn
 import numpy as np
-import unet
+from . import unet
 import torch
 
 '''

@@ -1,6 +1,6 @@
 import torch
 import torch.nn as nn
-from model_parts import UnetDoubleConv
+from .model_parts import UnetDoubleConv
 
 
 class unet(nn.Module):
