@@ -7,9 +7,9 @@ Arguments:
 
     - heads: prediction head
         heads = {
-                    'hm': args.num_classes,    # 脊椎熱圖
-                    'reg': 2*args.num_classes, # 脊椎關鍵點偏移量
-                    'wh': 2*4,                 # 脊椎關鍵點與中心點的距離向量
+                'hm': args.num_classes,             # 脊椎熱圖
+                'reg': 2 * args.num_classes,        # 脊椎關鍵點偏移量
+                'wh': 2 * 4 * args.num_classes,     # 脊椎關鍵點與中心點的距離
                 }
     - final_kernel: final output kernel size, usually set to 1 
     - head_conv: channel dim of intermediate convolution layer between head and feature layer
